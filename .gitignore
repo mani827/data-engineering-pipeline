@@ -1,0 +1,6 @@
+venv/
+*.tgz
+*.tar.gz
+airflow/
+__pycache__/
+*.pyc
